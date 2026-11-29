@@ -305,15 +305,7 @@ nav a[aria-current="location"] {
   background:var(--intro)
 }
 
-.intro-title {
-  display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(0,3fr);
-  gap:2rem;
-  align-items:start
-}
-
 .intro-title h2 {
-  grid-column:-2 / -1;
   font-size:clamp(3rem,5.5vw,6.3rem);
   max-width:52rem
 }
@@ -327,7 +319,6 @@ nav a[aria-current="location"] {
   grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
   gap:clamp(2rem,5vw,5rem);
   margin-top:3rem;
-  margin-left:calc((100% - 2rem)/4 + 2rem);
   padding-top:2.5rem;
   border-top:1px solid var(--line)
 }
@@ -834,12 +825,6 @@ nav a[aria-current="location"] {
   .about,.collaborations {
     gap:6%
   }
-  .intro-title {
-    grid-template-columns:1fr
-  }
-  .intro-grid {
-    margin-left:0
-  }
   .about-copy p {
     line-height:1.7
   }
@@ -926,9 +911,6 @@ nav a[aria-current="location"] {
     margin-top:2rem;
     padding-top:2rem;
     gap:1.5rem
-  }
-  .intro-title {
-    gap:1.25rem
   }
   .intro-title h2 {
     font-size:clamp(2.5rem,9vw,3.8rem)
