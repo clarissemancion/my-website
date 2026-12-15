@@ -1,6 +1,7 @@
 // Marker centers use the country outlines' 160 × 120 viewBox.
 window.photoLocationMarkers = {
   "Andhra Pradesh, India": [70.2, 81.6],
+  "Chikkamagaluru, India": [55.4, 91.8],
   "Goa, India": [49.6, 84.3],
   "Kerala, India": [57.2, 102.4],
   "Auch, France": [66.1, 87.8],
@@ -12,16 +13,20 @@ window.photoLocationMarkers = {
 
 window.photoDetails = {
   "bathrobe_mirror": {
-    "title": "Bathrobe and mirror"
+    "title": "Bathrobe and mirror",
+    "location": "Chikkamagaluru, India"
   },
   "sunlit_bath": {
-    "title": "Sunlit bath"
+    "title": "Sunlit bath",
+    "location": "Chikkamagaluru, India"
   },
   "stone_opening": {
-    "title": "Through the stone wall"
+    "title": "Through the stone wall",
+    "location": "Chikkamagaluru, India"
   },
   "courtyard_pool": {
-    "title": "Courtyard pool"
+    "title": "Courtyard pool",
+    "location": "Chikkamagaluru, India"
   },
   "mint_tea": {
     "title": "Tea for two",
