@@ -11,6 +11,18 @@ window.photoLocationMarkers = {
 };
 
 window.photoDetails = {
+  "bathrobe_mirror": {
+    "title": "Bathrobe and mirror"
+  },
+  "sunlit_bath": {
+    "title": "Sunlit bath"
+  },
+  "stone_opening": {
+    "title": "Through the stone wall"
+  },
+  "courtyard_pool": {
+    "title": "Courtyard pool"
+  },
   "mint_tea": {
     "title": "Tea for two",
     "location": "Chefchaouen, Morocco"
